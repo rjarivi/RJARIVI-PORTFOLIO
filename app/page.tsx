@@ -171,9 +171,9 @@ export default function Home() {
               {/* Right Side - Contact Content */}
               <div className="text-center lg:text-left space-y-8 order-1 lg:order-2">
                 <div className="space-y-6">
-                  <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-6">Let's Work Together</h2>
+                  <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-6">Let&apos;s Work Together</h2>
                   <p className="text-xl text-muted-foreground/80 leading-relaxed">
-                    Ready to bring your creative vision to life? Let's discuss your next project and create something amazing
+                    Ready to bring your creative vision to life? Let&apos;s discuss your next project and create something amazing
                     together.
                   </p>
                 </div>
